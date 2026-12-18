@@ -1,35 +1,25 @@
 <view class="page">
-  <view wx:if="{{loadingPosters}}" class="poster-state">
-    <view class="poster-loading-dot"></view>
-    <text>正在加载设备介绍</text>
-  </view>
-
-  <view wx:elif="{{marketingImages.length}}" class="poster-stream">
+  <view class="poster-stream">
     <image
       wx:for="{{marketingImages}}"
       wx:key="*this"
       class="marketing-image {{index === 0 ? 'marketing-image--first' : ''}}"
       src="{{item}}"
       mode="widthFix"
+      binderror="useLocalPosters"
       lazy-load="{{index > 1}}"
       show-menu-by-longpress="false"
     />
-  </view>
-
-  <view wx:else class="poster-state poster-empty">
-    <text class="poster-state-kicker">LINGZHI PAD</text>
-    <text class="poster-state-title">敬请期待</text>
-    <text class="poster-state-copy">可先咨询设备配置与到店体验</text>
   </view>
 
   <view class="conversion-card">
     <view class="conversion-orbit conversion-orbit-large"></view>
     <view class="conversion-orbit conversion-orbit-small"></view>
     <view class="conversion-content">
-    <text class="conversion-eyebrow">LINGZHI PAD</text>
-    <text class="conversion-title">给孩子一套更懂学习的工具</text>
-    <text class="conversion-copy">了解学习机配置、适用年级与购买方案</text>
+      <text class="conversion-eyebrow">LINGZHI PAD</text>
+      <text class="conversion-title">给孩子一套更懂学习的工具</text>
+      <text class="conversion-copy">了解学习机配置、适用年级与购买方案</text>
     </view>
-    <button class="conversion-button" bindtap="callService">电话咨询</button>
+    <button class="conversion-button" bindtap="callService">电话咨询 {{contactPhone}}</button>
   </view>
 </view>

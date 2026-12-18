@@ -9,7 +9,6 @@
 
 .eyebrow,
 .section-kicker,
-.auth-kicker,
 .state-kicker,
 .student-label {
   display: block;
@@ -100,15 +99,6 @@
   height: 6rpx;
   background: linear-gradient(90deg, #173a66, #2d8090);
   content: "";
-}
-
-.auth-index {
-  position: absolute;
-  top: 30rpx;
-  right: 30rpx;
-  color: #c1ccd7;
-  font-size: 22rpx;
-  font-weight: 800;
 }
 
 .auth-title {

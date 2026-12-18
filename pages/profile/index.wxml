@@ -11,9 +11,7 @@
   </view>
 
   <view wx:elif="{{dashboard.needs_phone_authorization}}" class="auth-card">
-    <text class="auth-index">01</text>
-    <text class="auth-kicker">WECHAT VERIFICATION</text>
-    <text class="auth-title">授权手机号，查看孩子成长记录</text>
+    <text class="auth-title">登录后查看孩子成长记录</text>
     <text class="auth-copy">手机号仅用于匹配老师在报名时登记的家长信息，不会向其他用户公开。</text>
     <button
       class="phone-auth-button"
@@ -21,7 +19,7 @@
       loading="{{authorizing}}"
       disabled="{{authorizing}}"
       bindgetphonenumber="authorizePhone"
-    >授权获取微信手机号</button>
+    >手机号快捷登录</button>
   </view>
 
   <block wx:elif="{{dashboard}}">
@@ -109,7 +107,7 @@
     <view wx:else class="state-card no-match-card">
       <text class="state-kicker">NO RECORD FOUND</text>
       <text class="state-title">暂未查询到报名信息</text>
-      <text class="state-copy">请确认报名预留手机号与当前微信手机号一致，或联系门店工作人员核对。</text>
+      <text class="state-copy">请确认报名预留手机号与登录手机号一致，或联系门店工作人员核对。</text>
     </view>
   </block>
 

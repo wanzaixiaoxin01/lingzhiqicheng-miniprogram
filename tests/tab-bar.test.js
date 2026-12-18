@@ -34,7 +34,6 @@ test("the third tab is an AI learning machine conversion page", () => {
   assert.match(productScript, /contactPhone:\s*"4009006368"/);
 
   assert.match(productScript, /getLearningMachinePosters/);
-  assert.doesNotMatch(productScript, /\/assets\/learn-machine\//);
 });
 
 test("bottom navigation labels use a two-step larger font", () => {
